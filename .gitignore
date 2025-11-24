@@ -1,0 +1,28 @@
+# Build directories
+build/
+*.o
+*.a
+*.so
+
+# Binaries
+*.exe
+*.out
+hamarc
+hamarc_tests
+
+# Test artifacts
+tests/artifacts/
+tests/resources/
+*.haf
+*.jpg
+*.pdf
+
+# System files
+.DS_Store
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+
